@@ -129,6 +129,8 @@ GameObject:
   m_Component:
   - component: {fileID: 218787747}
   - component: {fileID: 218787746}
+  - component: {fileID: 218787749}
+  - component: {fileID: 218787748}
   m_Layer: 0
   m_Name: Master
   m_TagString: Untagged
@@ -165,6 +167,30 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &218787748
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 218787745}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1b6c2319aafa92742951086ca10cb2b6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Retry
+--- !u!114 &218787749
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 218787745}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a3adddb973aa9c4f8ae41fd5bcead76, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Close
 --- !u!1 &330585543
 GameObject:
   m_ObjectHideFlags: 0
