@@ -12,7 +12,7 @@ Windows 10 / 11 (64bit)
 1. [GitHub Releasesのダウンロードリンク](https://github.com/CrazyAtCoder0817-tk/Breakout/releases/latest/download/Breakout.7z) から `Breakout.7z` をダウンロードします。
 2. ダウンロードしたファイルを解凍します。
    * Windows 11：OSの標準機能でそのまま解凍できます。
-   * Windows 10：[7-Zip](https://opensource.jp) などの解凍ソフトが必要です。
+   * Windows 10：[7-Zip](https://7-zip.opensource.jp/download.html) などの解凍ソフトが必要です。
 3. 中身の `Breakout.exe` を実行します。
    * **実行した際にWindowsからの警告画面が出ることがありますが、「詳細情報」→「実行」を押してください。**
 
