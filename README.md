@@ -14,7 +14,7 @@ Windows 10 / 11 (64bit)
    * Windows 11：OSの標準機能でそのまま解凍できます。
    * Windows 10：[7-Zip](https://7-zip.opensource.jp/download.html) などの解凍ソフトが必要です。
 3. 中身の `Breakout.exe` を実行します。
-> [!CAUTION]
+> [!Note]
 > **実行した際にWindowsからの警告画面が出ることがありますが、「詳細情報」→「実行」を押してください。**
 
 
