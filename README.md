@@ -1,10 +1,27 @@
 # Breakout!
+
 ## Breakoutとは？
-シンプルなブロック崩しです。Unity初心者のノリで作りました。
-## 遊び方
-[Github releasesのダウンロードリンク](https://github.com/CrazyAtCoder0817-tk/Breakout/releases/latest/download/Breakout.7z)で7-zipをダウンロードし、解凍してから中身のBreakout.exeを実行してください。**実行した際に、Windowsからの警告画面が出ることがありますが、「詳細情報」→「実行」を押してください。** スペースキーでゲームスタート、左右の矢印キーで反射板の操作、Rキーでリトライ、ESCキーで終了です。7-zipはWindows 11であればOSの標準機能で解凍できますが、Windows 10だとPCに7-zipがインストールされている必要があります。
+シンプルなブロック崩しです。Unity初心者のノリで作りました。  
+すべてのブロックを壊すまでの**クリアタイム**を計測できます。
+
 ## 対応OS
 Windows 10 / 11 (64bit)
+
+## 遊び方
+### 1. ダウンロードと起動
+1. [GitHub Releasesのダウンロードリンク](https://github.com/CrazyAtCoder0817-tk/Breakout/releases/latest/download/Breakout.7z) から `Breakout.7z` をダウンロードします。
+2. ダウンロードしたファイルを解凍します。
+   * Windows 11：OSの標準機能でそのまま解凍できます。
+   * Windows 10：[7-Zip](https://opensource.jp) などの解凍ソフトが必要です。
+3. 中身の `Breakout.exe` を実行します。
+   * **実行した際にWindowsからの警告画面が出ることがありますが、「詳細情報」→「実行」を押してください。**
+
+### 2. 操作方法
+* **スペースキー**：ゲームスタート
+* **← / →（左右の矢印キー）**：反射板の操作
+* **Rキー**：リトライ
+* **ESCキー**：ゲーム終了
+
 ## スクリーンショット
 <img width="266" alt="タイトル画面" src="https://github.com/user-attachments/assets/037f6614-c908-475a-913e-b2520fc92264" />
 <img width="266" alt="プレイ画面" src="https://github.com/user-attachments/assets/b58e0421-08fe-43a1-9774-6b4b804201af" />
