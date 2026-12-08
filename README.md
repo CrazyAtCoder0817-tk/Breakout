@@ -6,6 +6,6 @@
 ## 対応OS
 Windows 10 / 11 (64bit)
 ## スクリーンショット
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/037f6614-c908-475a-913e-b2520fc92264" />
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/b58e0421-08fe-43a1-9774-6b4b804201af" />
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/a50d1708-40db-4f19-b516-10ddbd2b592d" />
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/037f6614-c908-475a-913e-b2520fc92264" />
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/b58e0421-08fe-43a1-9774-6b4b804201af" />
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/a50d1708-40db-4f19-b516-10ddbd2b592d" />
